@@ -92,7 +92,7 @@ brigadista:
     curso_completo: "https://www.mercadopago.com.ar/link/1LvtRG1"
     gocuotas: "https://www.gocuotas.com/payment_link/checkouts/185037?verification=92518.5&order_amount=100000.0"
     sena: "https://www.mercadopago.com.ar/link/2gpNThV"
-    fecha_segunda_cuota: "22/01/2027"
+    fecha_segunda_cuota: "15/01/2027"
 
   inscripcion:
     script_url: "https://script.google.com/macros/s/AKfycbzCyeYd_4ihk1vBgRFfh7ieiGCq6M5ACUTggDm6O0RhuqbjHY2X57Z2qO77JbzmdY1r/exec"
