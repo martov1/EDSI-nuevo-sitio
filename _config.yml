@@ -89,7 +89,7 @@ brigadista:
     habilitar_sena: true
     valor_sena: "$30.000"
     valor_curso_completo: "$100.000"
-    curso_completo: "https://www.mercadopago.com.ar/link/1LvtRG1"
+    curso_completo: "https://www.mercadopago.com.ar/link/2qivUTe"
     gocuotas: "https://www.gocuotas.com/payment_link/checkouts/185037?verification=92518.5&order_amount=100000.0"
     sena: "https://www.mercadopago.com.ar/link/2gpNThV"
     fecha_segunda_cuota: "15/01/2027"
